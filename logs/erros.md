@@ -133,3 +133,6 @@
 
 ## atualizar_tom — 2026-12-08 22:46
 - Atas [280, 281, 282] sem score Claude — pontue via /pontuar-atas (Claude Code local) ou aguarde o passo claude-code-action do CI.
+
+## coletar_expectativas — 2026-12-15 11:36
+- OData: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
