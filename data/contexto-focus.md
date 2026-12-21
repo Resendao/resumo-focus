@@ -1,4 +1,4 @@
-# Contexto: Focus — 2026-12-15
+# Contexto: Focus — 2026-12-21
 
 > Gerado automaticamente via python-bcb (OData BCB). Use como âncora de expectativas de mercado.
 
@@ -19,4 +19,4 @@
 - **Câmbio 2026**: R$ 5.60/US$
 - **PIB 2026**: 1.70%
 
-_Fonte: cache do repositório — OData indisponível · Referência: 2026-12-15_
+_Fonte: cache do repositório — OData indisponível · Referência: 2026-12-21_

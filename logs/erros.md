@@ -142,3 +142,6 @@
 
 ## coletar_expectativas — 2026-12-16 05:23
 - OData: ConnectError: [Errno -2] Name or service not known
+
+## coletar_expectativas — 2026-12-21 22:12
+- OData: ConnectError: [Errno -2] Name or service not known
