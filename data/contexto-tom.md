@@ -31,4 +31,4 @@
 | 282 | 2026-11-04 | — | +0.60 | 13.75 | -0.25 |
 | 283 | 2026-12-09 | — | -1.50 | 13.75 | +0.00 |
 
-_Fonte: output/scores/scores_consolidado.csv · Gerado em 2026-12-16_
+_Fonte: output/scores/scores_consolidado.csv · Gerado em 2026-12-22_

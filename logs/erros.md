@@ -145,3 +145,9 @@
 
 ## coletar_expectativas — 2026-12-21 22:12
 - OData: ConnectError: [Errno -2] Name or service not known
+
+## atualizar_tom — 2026-12-22 18:29
+- Atas [280, 281, 282, 283] sem score Claude — pontue via /pontuar-atas (Claude Code local) ou aguarde o passo claude-code-action do CI.
+
+## coletar_expectativas — 2026-12-22 18:29
+- OData: ConnectError: [Errno -2] Name or service not known
